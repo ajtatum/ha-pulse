@@ -1,0 +1,11 @@
+{
+ "domain":"pulse_monitor",
+ "name":"Pulse Monitor",
+ "codeowners":[],
+ "config_flow":true,
+ "documentation":"https://github.com/ajtatum/ha-pulse",
+ "integration_type":"hub",
+ "iot_class":"local_polling",
+ "requirements":[],
+ "version":"0.1.0"
+}

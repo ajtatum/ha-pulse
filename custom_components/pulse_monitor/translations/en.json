@@ -1,0 +1,4 @@
+{
+ "config":{"step":{"user":{"title":"Connect to Pulse","description":"Enter the server base URL without /api. Use HTTPS and a token with monitoring:read. HTTP sends the token in clear text.","data":{"url":"Pulse URL","token":"API token"}},"reauth_confirm":{"title":"Replace Pulse token","data":{"token":"API token"}}},"error":{"cannot_connect":"Check the server URL, network, TLS certificate and API response.","invalid_auth":"Check the token and monitoring:read permission.","invalid_input":"Enter a valid server URL and token."},"abort":{"already_configured":"This Pulse server is already configured.","reauth_successful":"Token updated."}},
+ "options":{"step":{"init":{"data":{"interval":"Polling interval in seconds (30–3600)","hours":"Maximum backup age in hours (1–8760)"}}}}
+}
